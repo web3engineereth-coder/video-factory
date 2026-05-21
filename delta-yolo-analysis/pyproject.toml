@@ -1,0 +1,14 @@
+[project]
+name = "delta-yolo-analysis"
+version = "0.1.0"
+description = "Offline YOLO analysis for Delta game recordings (learning & education only)."
+readme = "README.md"
+requires-python = ">=3.11,<3.15"
+dependencies = [
+    "ultralytics",
+    "opencv-python",
+    "tqdm",
+    "numpy",
+    "roboflow",
+    "pyyaml",
+]

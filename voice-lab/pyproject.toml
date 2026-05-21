@@ -1,0 +1,15 @@
+[project]
+name = "voice-lab"
+version = "0.1.0"
+description = "Personal voice dataset and GPT-SoVITS TTS pipeline."
+readme = "README.md"
+requires-python = ">=3.13,<3.15"
+dependencies = [
+    "pyyaml",
+    "requests",
+    "pydub",
+    "audioop-lts",
+    "numpy",
+    "soundfile",
+    "tqdm",
+]

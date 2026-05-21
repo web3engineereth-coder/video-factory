@@ -1,0 +1,78 @@
+audio:
+  sample_rate: 44100
+  channels: 1
+  min_segment_seconds: 5
+  max_segment_seconds: 15
+  target_loudness: -16
+  silence_threshold_db: -40
+
+dataset:
+  speaker_name: "shen_liuming"
+  language: "zh"
+  train_ratio: 0.9
+  min_duration: 5
+  max_duration: 15
+
+tts:
+  provider: gpt_sovits_api
+  language: zh
+  speed: 1.0
+  output_sample_rate: 44100
+  auto_split: true
+  max_chunk_chars: 200
+  segment_gap_seconds: 0.15
+
+voice:
+  reference_audio: samples/my_ref.wav
+  reference_segment: raw_seg_0001.wav
+  auto_prompt_from_transcript: true
+  trim_ref_silence: true
+  prompt_text: "Web3经典错觉：Web3等于虚拟币。这个误解很正常。"
+  # 多段 aux 参考在 zero-shot 下容易拉偏音色，微调后再开
+  aux_reference_segments: []
+
+gpt_sovits_api:
+  seed: 42
+  use_aux_reference: false
+  temperature: 0.8
+  top_p: 0.85
+  top_k: 12
+  repetition_penalty: 1.35
+  sample_steps: 32
+  text_split_method: cut5
+  parallel_infer: false
+
+paths:
+  input_videos_dir: input/videos
+  input_text: input/script.txt
+  raw_audio_dir: samples/raw_audio
+  clean_audio_dir: samples/clean_audio
+  segments_dir: samples/segments
+  selected_dir: samples/selected
+  dataset_dir: dataset
+  transcripts_csv: dataset/transcripts.csv
+  output_audio: output/voice.wav
+  output_audio_long: output/voice_long.wav
+
+transcribe:
+  provider: existing_subtitles
+  language: zh
+  output_csv: dataset/transcripts.csv
+  subtitle_search_dirs:
+    - ../videos
+
+gpt_sovits:
+  enabled: true
+  project_dir: ../GPT-SoVITS
+  pretrained_model_dir: ../GPT-SoVITS/GPT_SoVITS/pretrained_models
+  output_model_dir: models/gpt_sovits_my_voice
+  api_url: "http://127.0.0.1:9880/tts"
+  use_api: true
+
+openvoice:
+  enabled: false
+  project_dir: ../OpenVoice
+
+safety:
+  only_use_own_voice: true
+  allow_third_party_voice: false

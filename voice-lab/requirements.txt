@@ -1,0 +1,7 @@
+pyyaml
+requests
+pydub
+audioop-lts
+numpy
+soundfile
+tqdm

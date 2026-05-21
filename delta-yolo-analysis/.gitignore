@@ -1,0 +1,35 @@
+.venv/
+.uv/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Weights & exports
+*.pt
+*.onnx
+models/*.pt
+
+# Datasets & training artifacts
+datasets_raw/
+datasets/
+runs/
+
+# Generated output (keep structure via gitkeep)
+output/*
+!output/.gitkeep
+
+# Raw extracted frames (legacy)
+datasets/images/raw/
+datasets/images/train/
+datasets/images/val/
+datasets/labels/
+
+# Local input videos
+input/*.mp4
+input/*.MP4
+input/*.mov
+input/*.mkv
+
+# Secrets
+.env
+*.env
