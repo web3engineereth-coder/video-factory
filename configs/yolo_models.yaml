@@ -1,0 +1,24 @@
+models:
+  pretrained_yolov8n_coco:
+    name: pretrained_yolov8n_coco
+    type: pretrained
+    framework: ultralytics
+    task: detect
+    model_path: delta-yolo-analysis/yolov8n.pt
+    label_type: coco_person
+    classes:
+      - person
+    status: active
+    description: 原版 YOLOv8n COCO 预训练模型，用作 person baseline
+
+  player_v1:
+    name: player_v1
+    type: custom
+    framework: ultralytics
+    task: detect
+    model_path: delta-yolo-analysis/runs/player/player_v1/weights/best.pt
+    label_type: delta_player
+    classes:
+      - player
+    status: experimental
+    description: 第一版自训练三角洲 player 模型，作为失败/对照基线

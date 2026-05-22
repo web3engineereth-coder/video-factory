@@ -1,0 +1,20 @@
+workflow_type: yolo_analysis
+steps:
+  - detect
+  - track
+  - extract_frames
+  - draft_edit
+  - subtitles
+  - export
+required_inputs:
+  - game_video
+expected_outputs:
+  - yolo_preview
+  - yolo_detection_json
+  - extracted_frame
+  - edit_preview
+  - final_video
+quality_checks:
+  - "检测结果可读"
+  - "关键目标被正确覆盖"
+  - "最终导出目录完整"

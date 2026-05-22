@@ -1,0 +1,12 @@
+default_conf: 0.35
+default_iou: 0.45
+default_imgsz: 1280
+default_tracker: bytetrack.yaml
+default_device: mps
+default_sample_rate: 1
+enable_tracking: false
+output_names:
+  preview_detect: preview_detect.mp4
+  detections: detections.json
+  best_config: best_config.json
+  extracted_frames: extracted_frames

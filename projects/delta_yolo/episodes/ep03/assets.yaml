@@ -1,0 +1,35 @@
+input_video:
+  key: video_01
+  path: delta-yolo-analysis/input/video_01.mp4
+  type: game_video
+  description: 三角洲原始测试视频
+models:
+  baseline:
+    model_key: pretrained_yolov8n_coco
+  player_v1:
+    model_key: player_v1
+selected_assets:
+  - key: yolo_compare_video
+    type: edit_preview
+    path: /Users/shen/workspace/src/github.com/inlook-web3/web3-video-factory/storage/library/generated/clips/yolo/delta_yolo/ep03/20260522_170924_delta_yolo_ep03_workflow_delta_yolo_compare/vertical_stack_compare.mp4
+    source_workflow_run_id: 20260522_170924_delta_yolo_ep03_workflow_delta_yolo_compare
+    description: YOLO 对比竖屏视频，可供后续剪辑工作流复用
+    status: ready
+  - key: yolo_compare_summary
+    type: report
+    path: /Users/shen/workspace/src/github.com/inlook-web3/web3-video-factory/storage/library/generated/clips/yolo/delta_yolo/ep03/20260522_170924_delta_yolo_ep03_workflow_delta_yolo_compare/compare_summary.md
+    source_workflow_run_id: 20260522_170924_delta_yolo_ep03_workflow_delta_yolo_compare
+    description: YOLO 对比摘要报告
+    status: ready
+  - key: yolo_evidence_frames
+    type: extracted_frame
+    path: /Users/shen/workspace/src/github.com/inlook-web3/web3-video-factory/storage/library/generated/clips/yolo/delta_yolo/ep03/20260522_170924_delta_yolo_ep03_workflow_delta_yolo_compare/selected_evidence_frames
+    source_workflow_run_id: 20260522_170924_delta_yolo_ep03_workflow_delta_yolo_compare
+    description: 差异证据帧目录，用于后续人工复核与脚本选择
+    status: ready
+  - key: edit_preview
+    type: edit_preview
+    path: /Users/shen/workspace/src/github.com/inlook-web3/web3-video-factory/storage/library/generated/clips/edit/delta_yolo/ep03/20260522_194355_delta_yolo_ep03_edit_preview_no_tts/edit_preview.mp4
+    source_run_id: 20260522_194355_delta_yolo_ep03_edit_preview_no_tts
+    description: no_tts 预览版剪辑视频，用于临时导出
+    status: selected

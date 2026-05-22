@@ -1,0 +1,17 @@
+engine: script_alignment
+default_format:
+  - srt
+  - ass
+language: zh-CN
+output_encoding: utf-8
+forbidden_keywords:
+  - mock
+  - test
+  - demo
+  - rejected
+
+style:
+  font_size: 58
+  max_chars_per_line: 16
+  position: bottom
+  safe_margin_bottom: 180

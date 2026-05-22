@@ -7,6 +7,7 @@ from pathlib import Path
 import numpy as np
 import requests
 import soundfile as sf
+from tts_normalize import load_terms, normalize_for_tts
 from tts_text import split_text_chunks
 from utils_audio import display_path, load_config, project_path
 from voice_ref import (
@@ -207,6 +208,16 @@ def parse_args() -> argparse.Namespace:
         action="store_true",
         help="Print ref_audio_path and prompt_text sent to GPT-SoVITS API.",
     )
+    parser.add_argument(
+        "--normalize-tts",
+        action="store_true",
+        help="Apply config/tts_terms.json before synthesis (YOLO->悠喽, etc.).",
+    )
+    parser.add_argument(
+        "--tts-terms",
+        default=None,
+        help="Optional path to tts_terms.json (default: config/tts_terms.json).",
+    )
     return parser.parse_args()
 
 
@@ -331,6 +342,11 @@ def main() -> None:
     provider_name = args.provider or str(config.get("tts", {}).get("provider", "gpt_sovits_api"))
 
     text = read_text_file(text_path)
+    if args.normalize_tts:
+        terms_path = Path(args.tts_terms) if args.tts_terms else None
+        terms = load_terms(terms_path.resolve() if terms_path else None)
+        text = normalize_for_tts(text, terms)
+        print("OK: TTS text normalized (tts_terms.json)")
     voice_ctx = prepare_voice_context(config)
     reference_audio = voice_ctx.reference_audio
 

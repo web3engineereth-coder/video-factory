@@ -1,0 +1,13 @@
+services:
+  gpt_sovits:
+    name: GPT-SoVITS
+    type: tts
+    api_base_url: http://127.0.0.1:9880
+    tts_endpoint: /tts
+    health_check:
+      mode: tcp
+      host: 127.0.0.1
+      port: 9880
+    status: external
+    mutable: false
+    notes: 主 pipeline 只能调用 API，不允许修改 GPT-SoVITS 内部文件

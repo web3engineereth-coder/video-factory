@@ -1,0 +1,132 @@
+{
+  "episode": "03",
+  "series": "ChatGPT 免费",
+  "series_episode": "01",
+  "label": "ChatGPT 免费 01",
+  "title": "ChatGPT Plus 免费了？先别激动",
+  "subtitle": "免费不等于不用付出代价",
+  "author": "沈柳名｜inlook",
+  "avatar": "assets/images/shen.png",
+  "input": "input/2026-05-18 ChatGPT Plus 免费了？先别激动.mp4",
+  "script": "content/scripts/chatgpt免费01.md",
+  "output": "output/chatgpt免费01_封面.png",
+  "description": "ChatGPT 免费 01\n\nChatGPT Plus 免费了？先别激动。\n免费不等于不用付出代价，先把规则和真实成本看清楚。\n\n沈柳名｜inlook\n",
+  "hashtags": [
+    "#ChatGPT",
+    "#OpenAI",
+    "#AI工具",
+    "#免费",
+    "#个人知识博主",
+    "#inlook"
+  ],
+  "cover": {
+    "source": "video_first_frame",
+    "frame_time": 0,
+    "frame_output": "work/chatgpt免费01/封面首帧.png",
+    "title": "ChatGPT 免费 01：Plus 免费了？",
+    "subtitle": "先别激动，先看清楚代价。"
+  },
+  "workflow": {
+    "prefer_manual_script": true,
+    "require_alignment_review": true,
+    "skip_opening": true,
+    "enable_endcard": true,
+    "endcard_duration": 1.4,
+    "burn_subtitles": true
+  },
+  "alignment": {
+    "min_confidence": 0.72,
+    "max_unmatched_ratio": 0.25,
+    "pause_between_segments": 0.15
+  },
+  "outputs": {
+    "whisper_txt": "work/chatgpt免费01/识别稿.txt",
+    "whisper_srt": "work/chatgpt免费01/识别字幕.srt",
+    "script_segments": "work/chatgpt免费01/字幕分段.json",
+    "alignment": "work/chatgpt免费01/对齐.json",
+    "alignment_report": "work/chatgpt免费01/对齐报告.md",
+    "final_srt_before_cut": "work/chatgpt免费01/剪前字幕.srt",
+    "final_srt_after_cut": "work/chatgpt免费01/剪后字幕.srt",
+    "cut_plan": "work/chatgpt免费01/剪辑方案.json",
+    "subtitle_check_report": "work/chatgpt免费01/字幕检查.md",
+    "cover_check_report": "work/chatgpt免费01/封面检查.md",
+    "preview_frame": "work/chatgpt免费01/预览帧.jpg",
+    "review_dir": "work/chatgpt免费01/检查包",
+    "alignment_review": "work/chatgpt免费01/检查包/对齐复核.md",
+    "preview_video": "work/chatgpt免费01/检查包/预览_字幕版.mp4",
+    "publish_check_report": "work/chatgpt免费01/发布检查.md",
+    "publish_package": "output/publish_package/chatgpt免费01",
+    "raw_txt": "output/chatgpt免费01_识别稿.txt",
+    "raw_srt": "output/chatgpt免费01_识别字幕.srt",
+    "final_srt": "output/chatgpt免费01_剪辑字幕.srt",
+    "content_plan": "output/chatgpt免费01_内容方案.json",
+    "cover": "output/chatgpt免费01_封面.png",
+    "opening": "output/chatgpt免费01_片头.mp4",
+    "quote_card": "output/chatgpt免费01_金句卡.mp4",
+    "final": "output/chatgpt免费01_剪辑.mp4",
+    "captioned": "output/chatgpt免费01_字幕版.mp4",
+    "hooked": "output/chatgpt免费01_开头强化.mp4",
+    "endcard": "output/chatgpt免费01_片尾.mp4",
+    "publish": "output/chatgpt免费01_发布.mp4"
+  },
+  "steps": {
+    "make_video": true,
+    "analyze_content": false,
+    "generate_cover": true,
+    "generate_opening": false,
+    "generate_quote_card": false,
+    "burn_subtitles": true,
+    "add_hook_text": false,
+    "generate_endcard": true,
+    "assemble_video": true
+  },
+  "transcription": {
+    "model": "small"
+  },
+  "cut": {
+    "mode": "fast",
+    "silence_threshold": "-35dB",
+    "min_silence": 0.35,
+    "keep_padding": 0.08
+  },
+  "opening": {
+    "enabled": false,
+    "duration": 2.7,
+    "screens": [
+      "ChatGPT 免费 01",
+      "Plus 免费了？",
+      "先别激动"
+    ]
+  },
+  "size": {
+    "width": 1080,
+    "height": 1920
+  },
+  "theme": {
+    "background_top": "#101418",
+    "background_middle": "#17211D",
+    "background_bottom": "#222824",
+    "primary_text": "#F8FAFC",
+    "secondary_text": "#D8DEE3",
+    "muted_text": "#AAB3BA",
+    "accent": "#FFFFFF"
+  },
+  "endcard": {
+    "enabled": true,
+    "duration": 1.4,
+    "title": "沈柳名",
+    "subtitle": "向内探索，向外构建",
+    "brand": "INLOOK",
+    "audio": "assets/audio/end_whoosh.wav",
+    "output": "output/chatgpt免费01_片尾.mp4"
+  },
+  "quote_card": {
+    "enabled": false
+  },
+  "hook": {
+    "enabled": false,
+    "text": "ChatGPT Plus 免费了？",
+    "duration": 2.0,
+    "output": "output/chatgpt免费01_开头强化.mp4"
+  }
+}

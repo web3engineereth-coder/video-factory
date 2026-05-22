@@ -1,0 +1,46 @@
+rules:
+  final_candidate:
+    contains:
+      - final_publish
+      - final_hardsub
+      - final_clean
+  subtitle:
+    filenames:
+      - subtitles.srt
+      - subtitles.ass
+    extensions:
+      - .srt
+      - .ass
+  source_script:
+    contains:
+      - voiceover_script
+  voiceover:
+    filenames:
+      - voiceover.wav
+      - voiceover.mp3
+  rejected:
+    contains:
+      - rejected
+  temp:
+    contains:
+      - tmp
+      - test
+      - mock
+      - demo
+  intermediate:
+    starts_with:
+      - _
+  report:
+    filenames:
+      - report.json
+      - report.md
+      - report.txt
+      - yolo_report.md
+      - edit_report.md
+      - tts_check_report.md
+  preview:
+    contains:
+      - compare
+      - player_video
+      - eval
+      - preview

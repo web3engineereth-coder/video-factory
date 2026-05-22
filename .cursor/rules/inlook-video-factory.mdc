@@ -1,0 +1,49 @@
+---
+description: web3-video-factory 项目核心工程约束，适用于所有会话
+alwaysApply: true
+---
+
+# INLOOK Video Factory — 工程约束
+
+> 本项目是多工作流 AI 内容生产系统。接手前先读 `docs/HANDOFF_CURRENT.md` 建立上下文。
+
+## 文件与产物保护
+
+- **不得删除旧文件**，包括 `delta-yolo-analysis/`、`voice-lab/`、`scripts/` 下的任何已有文件。
+- **不得移动旧产物**，`storage/runs/` 和 `storage/library/` 下的已有文件不能被迁移或重命名。
+- **不得在 run 失败时伪造产物**，失败必须写报告、标记 `manifest.status = failed`，不能生成假文件。
+
+## External Service 约束
+
+- `GPT-SoVITS/` 是 external service，**只允许通过 `http://127.0.0.1:9880` API 调用**，禁止修改其内部任何文件。
+- TTS API 不可用时，`tts_runner` 必须失败并写报告，**禁止用 mock/test/demo/rejected 音频替代正式口播**。
+- 修改 `voice-lab/` 训练逻辑的操作一律禁止。
+
+## Legacy 约束
+
+- `delta-yolo-analysis/` 是 legacy，只能通过 wrapper/adapter 读取或调用，**不能直接把其逻辑纳入正式 pipeline**。
+- `voice-lab/` 是 legacy/experimental，**不参与正式 pipeline**，后续只以接口方式接入。
+
+## 资产管理约束
+
+- 正式 workflow **只能从 `projects/{project}/episodes/{episode}/assets.yaml` 读取已登记资产**，禁止直接猜 `storage/runs/` 路径。
+- 任何 mock/test/demo/rejected 文件**不能进入 `selected_assets`、`storage/library/` 或 `storage/exports/`**。
+
+## Run 契约约束
+
+每次执行（Run）必须写：
+- `manifest.json`（含 status / inputs / outputs / failure_reason）
+- `inputs.json`
+- `outputs.json`
+- `log.txt`
+- 至少一个 report 文件
+
+## 新能力接入约束
+
+- 所有新能力**优先按 `workflow_runner` + `asset_promoter` + `assets.yaml` 模式接入**，不允许绕过。
+- 新工作流代码放在 `modules/` 下，不在 `delta-yolo-analysis/` 或 `GPT-SoVITS/` 内耦合业务逻辑。
+
+## 语言约定
+
+- 回答和文档**优先使用中文**。
+- 代码注释使用中文或英文均可，但 commit message 和 report 文件优先中文。

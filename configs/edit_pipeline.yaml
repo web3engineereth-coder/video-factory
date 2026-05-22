@@ -1,0 +1,24 @@
+mode:
+  supported:
+    - preview_no_tts
+    - final_with_voice
+
+output:
+  resolution: 1080x1920
+  fps: 30
+  format: mp4
+
+video:
+  keep_aspect_ratio: true
+  avoid_crop_detection_boxes: true
+
+audio:
+  original_video_volume: 0.15
+  bgm_volume: 0.12
+  voiceover_volume: 1.0
+
+forbidden_keywords:
+  - mock
+  - test
+  - demo
+  - rejected

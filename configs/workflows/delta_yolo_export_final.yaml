@@ -1,0 +1,31 @@
+workflow_key: delta_yolo_export_final
+project: delta_yolo
+default_episode: ep03
+description: 正式发布导出合同
+version: 1
+
+steps:
+  - step_key: export_final
+    type: publish_task
+    required: true
+    can_reuse: true
+    can_resume: true
+    mode: export_final
+    requires_assets:
+      - final_draft_video
+      - publish_note
+    expected_outputs:
+      - final_hardsub.mp4
+      - export_manifest.json
+      - publish_report.md
+    produces_assets:
+      - key: final_hardsub_video
+        type: final_video
+        promote_required: false
+
+promote_policy:
+  mode: none
+
+on_failure:
+  action: stop
+  reason_required: true

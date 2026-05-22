@@ -1,0 +1,35 @@
+{
+  "matched_sources": [
+    {
+      "source_audio": "raw 2.wav",
+      "audio_duration": 56.768005,
+      "matched_video_dir": "2026-05-18 ChatGPT Plus 免费了 先别激动",
+      "matched_raw_video": "../videos/2026-05-18 ChatGPT Plus 免费了 先别激动/raw.mp4",
+      "matched_subtitles": "../videos/2026-05-18 ChatGPT Plus 免费了 先别激动/subtitles.srt",
+      "diff_seconds": 0.043872,
+      "runner_up_diff_seconds": 6.526638
+    },
+    {
+      "source_audio": "raw 3.wav",
+      "audio_duration": 50.282653,
+      "matched_video_dir": "2026-05-18 Web3 经典错觉 02 能登录就算拥有",
+      "matched_raw_video": "../videos/2026-05-18 Web3 经典错觉 02 能登录就算拥有/raw.mp4",
+      "matched_subtitles": "../videos/2026-05-18 Web3 经典错觉 02 能登录就算拥有/subtitles.srt",
+      "diff_seconds": 0.041286,
+      "runner_up_diff_seconds": 6.44148
+    },
+    {
+      "source_audio": "raw.wav",
+      "audio_duration": 73.024014,
+      "matched_video_dir": "2026-05-18 Web3就是虚拟币吗",
+      "matched_raw_video": "../videos/2026-05-18 Web3就是虚拟币吗/raw.mp4",
+      "matched_subtitles": "../videos/2026-05-18 Web3就是虚拟币吗/subtitles.srt",
+      "diff_seconds": 0.02984,
+      "runner_up_diff_seconds": 16.299881
+    }
+  ],
+  "total_segments": 16,
+  "segments_with_text": 16,
+  "segments_without_text": 0,
+  "unmatched_segments": []
+}

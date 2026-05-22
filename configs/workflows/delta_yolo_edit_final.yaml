@@ -1,0 +1,35 @@
+workflow_key: delta_yolo_edit_final
+project: delta_yolo
+default_episode: ep03
+description: 基于 YOLO 对比视频、TTS 音频和字幕生成正式剪辑版本
+version: 1
+
+steps:
+  - step_key: build_final_edit
+    type: edit_task
+    required: true
+    can_reuse: true
+    can_resume: true
+    mode: final_with_voice
+    requires_assets:
+      - yolo_compare_video
+      - voiceover_audio
+      - subtitle_ass
+    expected_outputs:
+      - final_draft.mp4
+      - timeline.json
+      - edit_manifest.json
+      - edit_report.md
+    produces_assets:
+      - key: final_draft_video
+        type: edit_preview
+        promote_required: true
+
+promote_policy:
+  mode: manual
+  assets:
+    - final_draft_video
+
+on_failure:
+  action: stop
+  reason_required: true

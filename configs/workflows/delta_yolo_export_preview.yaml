@@ -1,0 +1,29 @@
+workflow_key: delta_yolo_export_preview
+project: delta_yolo
+default_episode: ep03
+description: 基于 yolo_compare_video 的预览导出合同
+version: 1
+
+steps:
+  - step_key: export_preview
+    type: publish_task
+    required: true
+    can_reuse: true
+    can_resume: true
+    mode: export_preview
+    requires_assets:
+      - yolo_compare_video
+    expected_outputs:
+      - export_manifest.json
+      - publish_report.md
+    produces_assets:
+      - key: export_preview
+        type: export_preview
+        promote_required: false
+
+promote_policy:
+  mode: none
+
+on_failure:
+  action: stop
+  reason_required: true

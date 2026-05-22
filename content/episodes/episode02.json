@@ -1,0 +1,120 @@
+{
+  "series": "Web3 经典错觉",
+  "author": "沈柳名｜inlook",
+  "avatar": "assets/images/shen.png",
+  "input": "input/2026-05-18 Web3 经典错觉 02：能登录，就算拥有？.mp4",
+  "script": "content/scripts/episode02.md",
+  "output": "output/cover02.png",
+  "cover": {
+    "source": "video_first_frame",
+    "frame_time": 0,
+    "title": "Web3 经典错觉 02：能登录，就算拥有？",
+    "subtitle": "账号被封那一刻，你才知道它不是你的。"
+  },
+  "workflow": {
+    "prefer_manual_script": true,
+    "require_alignment_review": true,
+    "skip_opening": true,
+    "enable_endcard": true,
+    "endcard_duration": 1.4,
+    "burn_subtitles": true
+  },
+  "alignment": {
+    "min_confidence": 0.72,
+    "max_unmatched_ratio": 0.25,
+    "pause_between_segments": 0.15
+  },
+  "outputs": {
+    "whisper_txt": "work/episode02/whisper_raw.txt",
+    "whisper_srt": "work/episode02/whisper_raw.srt",
+    "script_segments": "work/episode02/script_segments.json",
+    "alignment": "work/episode02/alignment.json",
+    "alignment_report": "work/episode02/alignment_report.md",
+    "final_srt_before_cut": "work/episode02/final_subtitles_before_cut.srt",
+    "final_srt_after_cut": "work/episode02/final_subtitles_after_cut.srt",
+    "cut_plan": "work/episode02/cut_plan.json",
+    "subtitle_check_report": "work/episode02/subtitle_check_report.md",
+    "preview_frame": "work/episode02/preview_frame.jpg",
+    "review_dir": "work/episode02/review",
+    "alignment_review": "work/episode02/review/alignment_review.md",
+    "preview_video": "work/episode02/review/preview_captioned.mp4",
+    "publish_check_report": "work/episode02/publish_check_report.md",
+    "publish_package": "output/publish_package/episode02",
+    "raw_txt": "output/raw02.txt",
+    "raw_srt": "output/raw02.srt",
+    "final_srt": "output/final02.srt",
+    "content_plan": "output/content_plan02.json",
+    "cover": "output/cover02.png",
+    "opening": "output/opening02.mp4",
+    "quote_card": "output/quote_card02.mp4",
+    "final": "output/final02.mp4",
+    "captioned": "output/final02_captioned.mp4",
+    "hooked": "output/final02_hooked.mp4",
+    "endcard": "output/endcard02.mp4",
+    "publish": "output/final_publish02.mp4"
+  },
+  "steps": {
+    "make_video": true,
+    "analyze_content": false,
+    "generate_cover": true,
+    "generate_opening": false,
+    "generate_quote_card": false,
+    "burn_subtitles": true,
+    "add_hook_text": false,
+    "generate_endcard": true,
+    "assemble_video": true
+  },
+  "transcription": {
+    "model": "small"
+  },
+  "cut": {
+    "mode": "fast",
+    "silence_threshold": "-35dB",
+    "min_silence": 0.35,
+    "keep_padding": 0.08
+  },
+  "opening": {
+    "enabled": false,
+    "duration": 2.7,
+    "screens": [
+      "Web3 经典错觉 02",
+      "账号真是你的吗？",
+      "平台一封，你什么都带不走"
+    ]
+  },
+  "size": {
+    "width": 1080,
+    "height": 1920
+  },
+  "theme": {
+    "background_top": "#07101D",
+    "background_middle": "#0E1A2B",
+    "background_bottom": "#202833",
+    "primary_text": "#F8FAFC",
+    "secondary_text": "#D1D5DB",
+    "muted_text": "#9CA3AF",
+    "accent": "#FFFFFF"
+  },
+  "endcard": {
+    "enabled": true,
+    "duration": 1.4,
+    "title": "沈柳名",
+    "subtitle": "向内探索，向外构建",
+    "brand": "INLOOK",
+    "audio": "assets/audio/end_whoosh.wav",
+    "output": "output/endcard02.mp4"
+  },
+  "quote_card": {
+    "enabled": false
+  },
+  "hook": {
+    "enabled": false,
+    "text": "账号真是你的吗？",
+    "duration": 2.0,
+    "output": "output/final02_hooked.mp4"
+  },
+  "episode": "02",
+  "label": "Web3 经典错觉 02",
+  "title": "Web3 经典错觉 02：能登录，就算拥有？",
+  "subtitle": "账号被封那一刻，你才知道它不是你的。"
+}

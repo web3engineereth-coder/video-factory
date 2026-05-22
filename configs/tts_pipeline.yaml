@@ -1,0 +1,13 @@
+engine: gpt_sovits
+api_base_url: http://127.0.0.1:9880
+default_voice: default
+sample_rate: 32000
+output_format: wav
+forbidden_keywords:
+  - mock
+  - test
+  - demo
+  - rejected
+
+volume:
+  voiceover: 1.0

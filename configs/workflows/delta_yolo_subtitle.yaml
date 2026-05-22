@@ -1,0 +1,41 @@
+workflow_key: delta_yolo_subtitle
+project: delta_yolo
+default_episode: ep03
+description: 基于 voiceover_audio 和 voiceover_script 生成字幕资产
+version: 1
+
+steps:
+  - step_key: generate_subtitles
+    type: subtitle_task
+    required: true
+    can_reuse: true
+    can_resume: true
+    requires_assets:
+      - voiceover_audio
+      - voiceover_script
+    expected_outputs:
+      - subtitles.srt
+      - subtitles.ass
+      - subtitle_manifest.json
+      - subtitle_check_report.md
+    produces_assets:
+      - key: subtitle_srt
+        type: subtitle
+        promote_required: true
+      - key: subtitle_ass
+        type: subtitle
+        promote_required: true
+      - key: subtitle_manifest
+        type: report
+        promote_required: true
+
+promote_policy:
+  mode: manual
+  assets:
+    - subtitle_srt
+    - subtitle_ass
+    - subtitle_manifest
+
+on_failure:
+  action: stop
+  reason_required: true

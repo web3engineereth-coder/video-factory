@@ -1,0 +1,50 @@
+run:
+  root: storage/runs/{run_id}
+  manifest: storage/runs/{run_id}/manifest.json
+  log: storage/runs/{run_id}/log.txt
+  artifacts: storage/runs/{run_id}/artifacts
+  reports: storage/runs/{run_id}/reports
+
+yolo:
+  root: storage/runs/{run_id}/artifacts/yolo
+  files:
+    - preview_detect.mp4
+    - preview_track.mp4
+    - detections.json
+    - tracks.json
+    - extracted_frames/
+    - yolo_report.md
+    - best_config.json
+
+tts:
+  root: storage/library/generated/tts/{project}/{episode}/{run_id}
+  files:
+    - voiceover.wav
+    - voiceover.txt
+    - tts_manifest.json
+    - tts_check_report.md
+
+subtitles:
+  root: storage/library/generated/subtitles/{project}/{episode}/{run_id}
+  files:
+    - subtitles.srt
+    - subtitles.ass
+    - subtitle_manifest.json
+
+edit:
+  root: storage/runs/{run_id}/artifacts/edit
+  files:
+    - timeline.json
+    - draft_preview.mp4
+    - hardsub_preview.mp4
+    - edit_report.md
+    - render_manifest.json
+
+export:
+  root: storage/exports/{project}/{episode}
+  files:
+    - final_hardsub.mp4
+    - final_clean.mp4
+    - cover.png
+    - publish_note.md
+    - export_manifest.json

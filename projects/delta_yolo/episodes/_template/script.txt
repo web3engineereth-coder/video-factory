@@ -1,0 +1,10 @@
+legacy placeholder
+
+该文件为旧模板遗留占位，当前保留，不作为新 SOP 的主模板入口。
+
+新规范优先使用：
+
+- `script.md`
+- `episode.yaml`
+- `assets.yaml`
+- `workflow.yaml`

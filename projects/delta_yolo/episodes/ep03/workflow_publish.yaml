@@ -1,0 +1,7 @@
+preview:
+  workflow_key: delta_yolo_export_preview
+  config: configs/workflows/delta_yolo_export_preview.yaml
+
+final:
+  workflow_key: delta_yolo_export_final
+  config: configs/workflows/delta_yolo_export_final.yaml

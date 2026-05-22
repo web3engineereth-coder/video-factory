@@ -1,0 +1,19 @@
+asset_types:
+  - raw_video
+  - raw_image
+  - raw_audio
+  - raw_doc
+  - face_video
+  - game_video
+  - screen_record
+  - bgm
+  - tts_audio
+  - subtitle
+  - yolo_preview
+  - yolo_detection_json
+  - extracted_frame
+  - edit_preview
+  - final_video
+  - cover
+  - publish_note
+  - report

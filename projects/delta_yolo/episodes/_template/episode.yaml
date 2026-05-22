@@ -1,0 +1,15 @@
+project: delta_yolo
+episode: episode_001
+title: "示例标题"
+status: draft
+workflow_type: yolo_analysis
+voice_mode: none
+input_assets:
+  - storage/library/raw/videos/game/example.mp4
+selected_assets:
+  - storage/library/raw/videos/game/example.mp4
+runs: []
+final_outputs:
+  - storage/exports/delta_yolo/episode_001/final_hardsub.mp4
+created_at: "2026-05-22T00:00:00+08:00"
+updated_at: "2026-05-22T00:00:00+08:00"

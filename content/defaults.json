@@ -1,0 +1,106 @@
+{
+  "series": "Web3 经典错觉",
+  "author": "沈柳名｜inlook",
+  "avatar": "assets/images/shen.png",
+  "input": "input/raw{episode}.mp4",
+  "script": "content/scripts/episode{episode}.md",
+  "output": "output/cover{episode}.png",
+  "workflow": {
+    "prefer_manual_script": true,
+    "require_alignment_review": true,
+    "skip_opening": true,
+    "enable_endcard": true,
+    "endcard_duration": 1.4,
+    "burn_subtitles": true
+  },
+  "alignment": {
+    "min_confidence": 0.72,
+    "max_unmatched_ratio": 0.25,
+    "pause_between_segments": 0.15
+  },
+  "outputs": {
+    "whisper_txt": "work/episode{episode}/whisper_raw.txt",
+    "whisper_srt": "work/episode{episode}/whisper_raw.srt",
+    "script_segments": "work/episode{episode}/script_segments.json",
+    "alignment": "work/episode{episode}/alignment.json",
+    "alignment_report": "work/episode{episode}/alignment_report.md",
+    "final_srt_before_cut": "work/episode{episode}/final_subtitles_before_cut.srt",
+    "final_srt_after_cut": "work/episode{episode}/final_subtitles_after_cut.srt",
+    "cut_plan": "work/episode{episode}/cut_plan.json",
+    "subtitle_check_report": "work/episode{episode}/subtitle_check_report.md",
+    "preview_frame": "work/episode{episode}/preview_frame.jpg",
+    "review_dir": "work/episode{episode}/review",
+    "alignment_review": "work/episode{episode}/review/alignment_review.md",
+    "preview_video": "work/episode{episode}/review/preview_captioned.mp4",
+    "publish_check_report": "work/episode{episode}/publish_check_report.md",
+    "publish_package": "output/publish_package/episode{episode}",
+    "raw_txt": "output/raw{episode}.txt",
+    "raw_srt": "output/raw{episode}.srt",
+    "final_srt": "output/final{episode}.srt",
+    "content_plan": "output/content_plan{episode}.json",
+    "cover": "output/cover{episode}.png",
+    "opening": "output/opening{episode}.mp4",
+    "quote_card": "output/quote_card{episode}.mp4",
+    "final": "output/final{episode}.mp4",
+    "captioned": "output/final{episode}_captioned.mp4",
+    "hooked": "output/final{episode}_hooked.mp4",
+    "endcard": "output/endcard{episode}.mp4",
+    "publish": "output/final_publish{episode}.mp4"
+  },
+  "steps": {
+    "make_video": true,
+    "analyze_content": false,
+    "generate_cover": true,
+    "generate_opening": false,
+    "generate_quote_card": false,
+    "burn_subtitles": true,
+    "add_hook_text": false,
+    "generate_endcard": true,
+    "assemble_video": true
+  },
+  "transcription": {
+    "model": "small"
+  },
+  "cut": {
+    "mode": "fast",
+    "silence_threshold": "-35dB",
+    "min_silence": 0.35,
+    "keep_padding": 0.08
+  },
+  "opening": {
+    "enabled": false,
+    "duration": 2.7,
+    "screens": []
+  },
+  "size": {
+    "width": 1080,
+    "height": 1920
+  },
+  "theme": {
+    "background_top": "#07101D",
+    "background_middle": "#0E1A2B",
+    "background_bottom": "#202833",
+    "primary_text": "#F8FAFC",
+    "secondary_text": "#D1D5DB",
+    "muted_text": "#9CA3AF",
+    "accent": "#FFFFFF"
+  },
+  "endcard": {
+    "enabled": true,
+    "duration": 1.4,
+    "title": "沈柳名",
+    "subtitle": "向内探索，向外构建",
+    "brand": "INLOOK",
+    "audio": "assets/audio/end_whoosh.wav",
+    "output": "output/endcard{episode}.mp4"
+  },
+  "quote_card": {
+    "enabled": false
+  },
+  "hook": {
+    "enabled": false,
+    "text": "",
+    "duration": 2.0,
+    "output": "output/final{episode}_hooked.mp4"
+  }
+}

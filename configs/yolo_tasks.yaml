@@ -1,0 +1,40 @@
+tasks:
+  pretrained_coco_eval:
+    task_type: predict_video
+    model_key: pretrained_yolov8n_coco
+    conf: 0.35
+    iou: 0.45
+    imgsz: 1280
+    tracker: none
+    sample_rate: 30
+    output_prefix: pretrained_coco
+
+  player_v1_eval:
+    task_type: predict_video
+    model_key: player_v1
+    conf: 0.35
+    iou: 0.45
+    imgsz: 1280
+    tracker: none
+    sample_rate: 30
+    output_prefix: player_v1
+
+  pretrained_coco_track_eval:
+    task_type: track_video
+    model_key: pretrained_yolov8n_coco
+    conf: 0.35
+    iou: 0.45
+    imgsz: 1280
+    tracker: bytetrack.yaml
+    sample_rate: 30
+    output_prefix: pretrained_coco_track
+
+  player_v1_track_eval:
+    task_type: track_video
+    model_key: player_v1
+    conf: 0.35
+    iou: 0.45
+    imgsz: 1280
+    tracker: bytetrack.yaml
+    sample_rate: 30
+    output_prefix: player_v1_track

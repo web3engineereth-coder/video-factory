@@ -1,0 +1,14 @@
+workflow_key: delta_yolo_tts
+project: delta_yolo
+default_episode: ep03
+
+steps:
+  - step_key: generate_voiceover
+    type: tts_task
+    script: projects/delta_yolo/episodes/ep03/script.md
+
+expected_outputs:
+  - voiceover.wav
+  - voiceover.txt
+  - tts_manifest.json
+  - tts_check_report.md

@@ -1,0 +1,22 @@
+modes:
+  - export_preview
+  - export_final
+
+export_paths:
+  preview: "storage/exports/{project}/{episode}/final_compare_preview.mp4"
+  final: "storage/exports/{project}/{episode}/final_hardsub.mp4"
+
+requirements:
+  preview:
+    required_assets:
+      - yolo_compare_video
+  final:
+    required_assets:
+      - final_draft_video
+      - publish_note
+
+forbidden_keywords:
+  - mock
+  - test
+  - demo
+  - rejected

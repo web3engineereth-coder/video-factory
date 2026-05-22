@@ -1,0 +1,20 @@
+workflow_type: digital_safety
+steps:
+  - collect_evidence
+  - select_materials
+  - narration
+  - subtitles
+  - edit
+  - export
+required_inputs:
+  - raw_image
+  - raw_doc
+expected_outputs:
+  - subtitle
+  - edit_preview
+  - final_video
+  - publish_note
+quality_checks:
+  - "证据素材可追溯"
+  - "讲解顺序清晰"
+  - "导出目录完整"

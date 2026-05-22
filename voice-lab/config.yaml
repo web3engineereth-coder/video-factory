@@ -34,10 +34,10 @@ voice:
 gpt_sovits_api:
   seed: 42
   use_aux_reference: false
-  temperature: 0.8
-  top_p: 0.85
+  temperature: 0.92
+  top_p: 0.88
   top_k: 12
-  repetition_penalty: 1.35
+  repetition_penalty: 1.28
   sample_steps: 32
   text_split_method: cut5
   parallel_infer: false

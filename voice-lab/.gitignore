@@ -1,0 +1,16 @@
+input/videos/
+samples/raw_audio/
+samples/clean_audio/
+samples/segments/
+samples/selected/
+dataset/wavs/
+models/
+output/
+*.wav
+*.mp3
+*.mp4
+*.mov
+*.mkv
+*.pt
+*.pth
+*.ckpt

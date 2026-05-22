@@ -1,0 +1,9 @@
+{
+  "total_selected_wavs": 16,
+  "usable_wavs": 16,
+  "skipped_missing_text": 0,
+  "skipped_files": [],
+  "train_items": 14,
+  "val_items": 2,
+  "total_duration_seconds": 133.853
+}

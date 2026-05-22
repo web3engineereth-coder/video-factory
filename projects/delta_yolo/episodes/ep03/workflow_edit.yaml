@@ -1,0 +1,7 @@
+preview:
+  workflow_key: delta_yolo_edit_preview
+  config: configs/workflows/delta_yolo_edit_preview.yaml
+
+final:
+  workflow_key: delta_yolo_edit_final
+  config: configs/workflows/delta_yolo_edit_final.yaml

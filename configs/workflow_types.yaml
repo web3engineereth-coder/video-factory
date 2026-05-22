@@ -1,0 +1,7 @@
+workflow_types:
+  - face_talk
+  - tts_narration
+  - yolo_analysis
+  - material_mix
+  - digital_safety
+  - hybrid

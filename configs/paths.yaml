@@ -1,0 +1,24 @@
+storage:
+  library: storage/library
+  inbox: storage/inbox
+  raw: storage/library/raw
+  work: storage/work
+  runs: storage/runs
+  exports: storage/exports
+
+assets:
+  fonts: storage/library/reusable/fonts
+  bgm: storage/library/reusable/bgm
+  overlays: storage/library/reusable/overlays
+  templates: storage/library/reusable/templates
+
+projects:
+  delta_yolo: projects/delta_yolo
+  digital_safety: projects/digital_safety
+
+external:
+  gpt_sovits: GPT-SoVITS
+
+legacy:
+  delta_yolo_analysis: delta-yolo-analysis
+  voice_lab: voice-lab

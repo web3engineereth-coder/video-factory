@@ -1,0 +1,10 @@
+project: delta_yolo
+title: "Delta YOLO"
+status: active
+default_workflow: yolo_analysis
+legacy_paths:
+  - delta-yolo-analysis
+notes:
+  - "delta-yolo-analysis 旧目录暂时作为 legacy 保留。"
+  - "GPT-SoVITS 作为 external service，只允许 API 调用，不允许主 pipeline 修改其内部文件。"
+  - "voice-lab 暂时作为 legacy / experimental 保留，不参与正式 pipeline。"

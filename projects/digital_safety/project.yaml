@@ -1,0 +1,10 @@
+project: digital_safety
+title: "Digital Safety"
+status: active
+default_workflow: digital_safety
+legacy_paths:
+  - voice-lab
+notes:
+  - "delta-yolo-analysis 旧目录暂时作为 legacy 保留。"
+  - "GPT-SoVITS 作为 external service，只允许 API 调用，不允许主 pipeline 修改其内部文件。"
+  - "voice-lab 暂时作为 legacy / experimental 保留，不参与正式 pipeline。"

@@ -1,0 +1,28 @@
+workflows:
+  delta_yolo_compare:
+    required_outputs:
+      - vertical_stack_compare
+      - compare_summary
+      - selected_evidence_frames
+      - workflow_report
+    promote_assets:
+      - key: yolo_compare_video
+        type: edit_preview
+        output_key: vertical_stack_compare
+        target_name: vertical_stack_compare.mp4
+        description: YOLO 对比竖屏视频，可供后续剪辑工作流复用
+      - key: yolo_compare_summary
+        type: report
+        output_key: compare_summary
+        target_name: compare_summary.md
+        description: YOLO 对比摘要报告
+      - key: yolo_workflow_report
+        type: report
+        output_key: workflow_report
+        target_name: workflow_report.md
+        description: 本次 workflow 的编排报告
+      - key: yolo_evidence_frames
+        type: extracted_frame
+        output_key: selected_evidence_frames
+        target_name: selected_evidence_frames
+        description: 差异证据帧目录，用于后续人工复核与脚本选择

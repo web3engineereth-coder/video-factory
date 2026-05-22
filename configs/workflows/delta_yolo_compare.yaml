@@ -1,0 +1,27 @@
+workflow_key: delta_yolo_compare
+project: delta_yolo
+default_episode: ep03
+
+steps:
+  - step_key: pretrained_coco_eval
+    type: yolo_task
+    task_key: pretrained_coco_eval
+
+  - step_key: player_v1_eval
+    type: yolo_task
+    task_key: player_v1_eval
+
+  - step_key: compare_vertical
+    type: yolo_compare
+    layout: vertical_stack
+    left_step: pretrained_coco_eval
+    right_step: player_v1_eval
+    left_label: 原版 YOLO person
+    right_label: 自训练 player_v1
+
+expected_outputs:
+  - pretrained_coco_preview
+  - player_v1_preview
+  - vertical_stack_compare
+  - compare_summary
+  - selected_evidence_frames

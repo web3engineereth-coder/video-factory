@@ -1,0 +1,33 @@
+workflow_key: delta_yolo_edit_preview
+project: delta_yolo
+default_episode: ep03
+description: 基于 yolo_compare_video 生成无 TTS 的剪辑预览
+version: 1
+
+steps:
+  - step_key: build_preview_edit
+    type: edit_task
+    required: true
+    can_reuse: true
+    can_resume: true
+    mode: preview_no_tts
+    requires_assets:
+      - yolo_compare_video
+    expected_outputs:
+      - edit_preview.mp4
+      - timeline.json
+      - edit_manifest.json
+      - edit_report.md
+    produces_assets:
+      - key: edit_preview
+        type: edit_preview
+        promote_required: true
+
+promote_policy:
+  mode: manual
+  assets:
+    - edit_preview
+
+on_failure:
+  action: stop
+  reason_required: true

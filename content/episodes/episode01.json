@@ -1,0 +1,110 @@
+{
+  "episode": "01",
+  "series": "Web3 经典错觉",
+  "input": "input/raw01.mp4",
+  "label": "Web3 经典错觉 01",
+  "title": "Web3 = 虚拟币？",
+  "subtitle": "很多人一开始就理解错了",
+  "author": "沈柳名｜inlook",
+  "avatar": "assets/images/shen.png",
+  "output": "output/cover01.png",
+  "script": "content/scripts/episode01.md",
+  "workflow": {
+    "prefer_manual_script": true,
+    "require_alignment_review": true,
+    "skip_opening": true,
+    "enable_endcard": true,
+    "endcard_duration": 1.4,
+    "burn_subtitles": true
+  },
+  "alignment": {
+    "min_confidence": 0.72,
+    "max_unmatched_ratio": 0.25,
+    "pause_between_segments": 0.15
+  },
+  "outputs": {
+    "whisper_txt": "work/episode01/whisper_raw.txt",
+    "whisper_srt": "work/episode01/whisper_raw.srt",
+    "script_segments": "work/episode01/script_segments.json",
+    "alignment": "work/episode01/alignment.json",
+    "alignment_report": "work/episode01/alignment_report.md",
+    "final_srt_before_cut": "work/episode01/final_subtitles_before_cut.srt",
+    "final_srt_after_cut": "work/episode01/final_subtitles_after_cut.srt",
+    "cut_plan": "work/episode01/cut_plan.json",
+    "subtitle_check_report": "work/episode01/subtitle_check_report.md",
+    "preview_frame": "work/episode01/preview_frame.jpg",
+    "review_dir": "work/episode01/review",
+    "alignment_review": "work/episode01/review/alignment_review.md",
+    "preview_video": "work/episode01/review/preview_captioned.mp4",
+    "publish_check_report": "work/episode01/publish_check_report.md",
+    "publish_package": "output/publish_package/episode01",
+    "raw_txt": "output/raw01.txt",
+    "raw_srt": "output/raw01.srt",
+    "final_srt": "output/final01.srt",
+    "content_plan": "output/content_plan.json",
+    "cover": "output/cover01.png",
+    "opening": "output/opening01.mp4",
+    "quote_card": "output/quote_card01.mp4",
+    "final": "output/final01.mp4",
+    "captioned": "output/final01_captioned.mp4",
+    "hooked": "output/final01_hooked.mp4",
+    "endcard": "output/endcard01.mp4",
+    "publish": "output/final_publish01.mp4"
+  },
+  "steps": {
+    "make_video": true,
+    "analyze_content": true,
+    "generate_cover": true,
+    "generate_opening": false,
+    "generate_quote_card": false,
+    "burn_subtitles": true,
+    "add_hook_text": true,
+    "generate_endcard": true,
+    "assemble_video": true
+  },
+  "transcription": {
+    "model": "small"
+  },
+  "cut": {
+    "mode": "fast"
+  },
+  "opening": {
+    "enabled": false,
+    "duration": 2.7,
+    "screens": [
+      "Web3 经典错觉 01",
+      "Web3 = 虚拟币？",
+      "很多人一开始就理解错了"
+    ]
+  },
+  "size": {
+    "width": 1080,
+    "height": 1920
+  },
+  "theme": {
+    "background_top": "#111827",
+    "background_bottom": "#2f3136",
+    "primary_text": "#F8FAFC",
+    "secondary_text": "#D1D5DB",
+    "muted_text": "#9CA3AF",
+    "accent": "#FFFFFF"
+  },
+  "endcard": {
+    "enabled": true,
+    "duration": 1.4,
+    "title": "沈柳名",
+    "subtitle": "向内探索，向外构建",
+    "brand": "INLOOK",
+    "audio": "assets/audio/end_whoosh.wav",
+    "output": "output/endcard01.mp4"
+  },
+  "quote_card": {
+    "enabled": false
+  },
+  "hook": {
+    "enabled": true,
+    "text": "Web3 = 虚拟币？",
+    "duration": 2.0,
+    "output": "output/final01_hooked.mp4"
+  }
+}

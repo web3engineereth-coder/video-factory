@@ -1,0 +1,10 @@
+assets:
+  raw_inputs:
+    - type: game_video
+      path: storage/library/raw/videos/game/example.mp4
+  reusable_inputs:
+    - type: bgm
+      path: storage/library/reusable/bgm/example.mp3
+  generated_inputs: []
+  selected_assets:
+    - storage/library/raw/videos/game/example.mp4

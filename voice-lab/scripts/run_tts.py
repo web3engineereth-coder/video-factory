@@ -42,6 +42,16 @@ def parse_args() -> argparse.Namespace:
         action="store_true",
         help="Pass through to tts.py: single API call, no merge.",
     )
+    parser.add_argument(
+        "--normalize-tts",
+        action="store_true",
+        help="Apply config/tts_terms.json (YOLO->悠喽) before synthesis.",
+    )
+    parser.add_argument(
+        "--chinese-friendly",
+        action="store_true",
+        help="Alias for --normalize-tts.",
+    )
     return parser.parse_args()
 
 
@@ -70,6 +80,8 @@ def main() -> None:
     ]
     if args.no_split:
         cmd.append("--no-split")
+    if args.normalize_tts or args.chinese_friendly:
+        cmd.append("--normalize-tts")
 
     print("Running:", " ".join(cmd))
     subprocess.run(cmd, cwd=PROJECT_ROOT, check=True)

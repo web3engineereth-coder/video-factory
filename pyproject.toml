@@ -1,0 +1,10 @@
+[project]
+name = "web3-video-factory"
+version = "0.2.0"
+description = "Web3 classic illusion short video production pipeline."
+readme = "README.md"
+requires-python = ">=3.11,<3.15"
+dependencies = [
+    "faster-whisper>=1.2.1",
+    "pillow>=11.3.0",
+]

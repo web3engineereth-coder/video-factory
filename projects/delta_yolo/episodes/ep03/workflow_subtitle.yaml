@@ -1,0 +1,2 @@
+workflow_key: delta_yolo_subtitle
+config: configs/workflows/delta_yolo_subtitle.yaml

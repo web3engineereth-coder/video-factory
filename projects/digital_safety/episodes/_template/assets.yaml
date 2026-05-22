@@ -1,0 +1,10 @@
+assets:
+  raw_inputs:
+    - type: raw_image
+      path: storage/library/raw/images/comments/example.png
+  reusable_inputs:
+    - type: bgm
+      path: storage/library/reusable/bgm/example.mp3
+  generated_inputs: []
+  selected_assets:
+    - storage/library/raw/images/comments/example.png

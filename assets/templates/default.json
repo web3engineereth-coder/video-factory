@@ -1,0 +1,22 @@
+{
+  "type": "default",
+  "description": "默认口播模板",
+  "video_speed": 1.0,
+  "voice_speed": 1.0,
+  "cut_silence": false,
+  "music_mood": "calm_explain",
+  "bgm_volume": 0.08,
+  "voice_volume": 1.0,
+  "subtitle_style": {
+    "font_size": 56,
+    "primary_color": "#FFFFFF",
+    "highlight_color": "#FFE94A",
+    "stroke_color": "#000000",
+    "stroke_width": 3
+  },
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  }
+}
